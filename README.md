@@ -103,7 +103,7 @@ Give it a star ⭐ on GitHub!
 
 
 ![Project Demo](assets/analysis.png)
-
+![alt text](image.png)
 ![Fraud](assets/analysisfrud.png)
-
+![alt text](image-1.png)
 ![Database](assets/database1.png)
