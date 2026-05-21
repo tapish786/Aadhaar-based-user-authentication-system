@@ -57,7 +57,7 @@ Aadhaar-Auth-System/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/tapish786/Aadhaar-based-user-authentication-system/settings
+git clone https://github.com/your-username/aadhaar-auth-system.git
 cd aadhaar-auth-system
 2. Install dependencies
 pip install -r requirements.txt
@@ -98,3 +98,8 @@ Tapish & Team
 
 ⭐ If you like this project
 Give it a star ⭐ on GitHub!
+## 📸 Demo
+
+![Project Demo](assets/analysis.png)
+[Fraud](assets/analysisfrud.png)
+![Database](assets/database1.png)
