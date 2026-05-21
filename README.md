@@ -94,14 +94,16 @@ Cloud database integration
 This project demonstrates how AI, OCR, and database systems can be combined to create a simple and effective authentication system.
 
 👨‍💻 Author
-Tapish & Team
+Tapish & Akshat
 
 ⭐ If you like this project
 Give it a star ⭐ on GitHub!
 ## 📸 Demo
 
-## 📸 Demo
+
 
 ![Project Demo](assets/analysis.png)
+
 ![Fraud](assets/analysisfrud.png)
+
 ![Database](assets/database1.png)
