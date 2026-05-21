@@ -100,6 +100,8 @@ Tapish & Team
 Give it a star ⭐ on GitHub!
 ## 📸 Demo
 
+## 📸 Demo
+
 ![Project Demo](assets/analysis.png)
-[Fraud](assets/analysisfrud.png)
+![Fraud](assets/analysisfrud.png)
 ![Database](assets/database1.png)
